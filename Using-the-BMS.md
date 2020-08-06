@@ -26,7 +26,7 @@ The UART will remain **enabled** and **active**, although if the device communic
 
 If you want to **charge** the battery, the **reset** button must be pressed once a charger is **connected**. After the board resets, the BMS will enter **charge/balance/discharge** mode and will disregard the low charge error. Once the battery has **recovered** from the low charge state, the BMS will return to **normal operation**.
 
-If the BMS **fails** to recover the battery, this likely means the battery is **damaged** or that the battery's charge was **too low** to recover from. (see [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting))
+If the BMS **fails** to recover the battery, this likely means the battery is **damaged** or that the battery's charge was **too low** to recover from. (see [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting#recovering-from-low-charge))
 
 Furthermore, a very low battery could **damage** the BMS, or prevent it from functioning properly. Monitoring the BMS with the built-in USB port and your favorite serial monitor is **highly recommended**.
 
@@ -35,7 +35,7 @@ In the event that an **unrecoverable** error occurred, resulting in an exception
 
 At this point, the BMS will need a **power cycle** or the **reset button** to be pressed.
 
-Please create an **issue** on this repository if an error occurs after reading [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting).
+Please create an **issue** on this repository if an error occurs.
 
 # Connections
 The SuperBMS has **8** connections.
