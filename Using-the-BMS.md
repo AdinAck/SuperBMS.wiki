@@ -20,7 +20,7 @@ In this mode, the UART **will** still function, but many of the board's ICs will
 
 If you want to **charge** the battery, the **reset** button must be pressed once a charger is **connected**. After the board resets, the BMS will enter **charge/balance/discharge** mode and will disregard the low charge error. Once the battery has **recovered** from the low charge state, the BMS will return to **normal operation**.
 
-If the BMS **fails** to recover the battery, this likely means the battery is **damaged** or that the battery's charge was **too low** to recover from. (see [Troubleshooting]())
+If the BMS **fails** to recover the battery, this likely means the battery is **damaged** or that the battery's charge was **too low** to recover from. (see [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting))
 
 ### Error State
 In the event that an **unrecoverable** error occurred, resulting in an exception being raised in **CircuitPython**, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then **exit**.
