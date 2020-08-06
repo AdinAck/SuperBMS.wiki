@@ -111,13 +111,13 @@ The **minimum** cell voltage before **alarm**.
 The **maximum** cell voltage before **alarm**.
 
 ### targetVoltage
-The voltage the BMS will try to **achieve** during [Charge/Balance/Discharge]().
+The voltage the BMS will try to **achieve** during [Charge/Balance/Discharge](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#chargebalancedischarge).
 
 ### warningVoltage
 If a cell drops **below** this voltage, the BMS will set the corresponding index of the status summary to **True** when a device requests it.
 
 ### shutdownVoltage
-If a cell drops **below** this voltage, the BMS will switch to [Emergency Low Power]() mode.
+If a cell drops **below** this voltage, the BMS will switch to [Emergency Low Power](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#emergency-low-power) mode.
 
 ### dV
 The target maximum cell voltage difference for **balancing**.
@@ -126,7 +126,7 @@ The target maximum cell voltage difference for **balancing**.
 The **duration** of the charge/balance/discharge cycle.
 
 ### errorDetect
-The **change** in voltage per cell **between measurements** to trigger a [Measurement Error]().
+The **change** in voltage per cell **between measurements** to trigger a [Measurement Error](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting#measurement-error).
 
 ### verbose
 Activates lots of print statements for the built-in USB console.
