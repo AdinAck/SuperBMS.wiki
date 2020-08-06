@@ -10,4 +10,4 @@
 - Code
 ## Interfacing with the BMS
 - Connections
-- Code
+- Usage
