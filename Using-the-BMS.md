@@ -73,19 +73,19 @@ In the [main](https://github.com/AdinAck/SuperBMS/blob/master/code/main.py) scri
 The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is where most of the stuff gets done, it also contains all of the important **variables**.
 
 ### Here are the variables that can be changed:
-- mode
-- cellCount
-- maxTemp
-- fanTrigger
-- minVoltage
-- maxVoltage
-- targetVoltage
-- warningVoltage
-- shutdownVoltage
-- dV
-- balTime
-- errorDetect
-- verbose
+- [mode](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#mode)
+- [cellCount](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#cellcount)
+- [maxTemp](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#maxtemp)
+- [fanTrigger](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#fantrigger)
+- [minVoltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#minvoltage)
+- [maxVoltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#maxvoltage)
+- [targetVoltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#targetvoltage)
+- [warningVoltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#warningvoltage)
+- [shutdownVoltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#shutdownvoltage)
+- [dV](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#dv)
+- [balTime](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#baltime)
+- [errorDetect](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#errordetect)
+- [verbose](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#verbose)
 
 ***
 
