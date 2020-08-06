@@ -4,21 +4,24 @@ The SuperBMS has 3 modes: Idle, Charge/Balance/Discharge, and Emergency Low Powe
 ### Idle
 When the BMS is in Idle mode, it will constantly monitor the cell voltages and board temperatures. If anything goes wrong, an alarm will be triggered, and a reason for the alarm will be printed to the serial console whether or not verbosity is turned on.
 
-The BMS will **not** be able to charge/balance/discharge the battery at any time while in Idle mode. The mode **must** be externally changed in order for the BMS to be able to charge/balance/discharge.
+The BMS will **not** be able to charge/balance/discharge the battery at any time while in idle mode. The mode **must** be externally changed in order for the BMS to be able to charge/balance/discharge.
 
 ### Charge/Balance/Discharge
 In this mode, the BMS will either charge, balance, or discharge the battery depending on what the target voltage is.
 
 In order for charging to work, an external battery charger must be connected (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections)).
 
-If the battery is balanced and at the target voltage, the BMS mode will automatically switch back to Idle, and 2 chirps will be played by the buzzer.
+If the battery is balanced and at the target voltage, the BMS mode will automatically switch back to idle, and 2 chirps will be played by the buzzer.
 
 ### Emergency Low Power
 In the event that a severe measurement/battery error occurs or the battery is at a critically low charge, the BMS will switch to this mode.
 
-In this mode, the UART will still function, but many of the board's ICs will be put to sleep or deactivated. Charging will **not** be possible while in this mode, the BMS **must** be set back to Charge/Balance/Discharge mode in order to charge, although this is not recommended until the error has been resolved.
+In this mode, the UART **will** still function, but many of the board's ICs will be put to **sleep** or **deactivated**. Many important operations will **not** function as well, like temperature regulation.
 
-If the BMS is in this mode due to a critically low battery charge, the **"Force Charge"** command **must** be used in order charge the battery.
+If the BMS is in this mode due to a **measurement/battery error** and you want the BMS to go back to **normal operation**, setting the mode to idle or charge/balance/discharge may work, but the event that caused the BMS to switch to this mode is **likely to occur again**. Attempting to use a battery that often causes the BMS to switch to this mode is **not** advised and could be very **dangerous**.
+
+If the BMS is in this mode due to a **critically low battery**, and you want to **charge** the battery, setting the mode to charge/balance/discharge will **not** work since the battery's charge will trigger switching to this mode again. To **force** the BMS to allow charging, the **"Force Charge"** command **must** be used.
+
 ### Error State
 If an error occurs in the _code_ of the BMS rather than in real life, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then **exit**.
 
