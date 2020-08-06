@@ -1,7 +1,7 @@
 # Connections
 The SuperBMS uses a bidirectional UART interface for programming or reading values while in use.
 
-On the bottom right of the board next to the microcontroller are the UART optocouplers and some indicator LEDs.
+On the bottom right of the board next to the microcontroller are the UART optocouplers.
 The pins have the following labels:
 - GND - Digital low
 - Rx - Receive (data into BMS)
