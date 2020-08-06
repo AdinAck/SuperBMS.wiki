@@ -86,3 +86,7 @@ The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is
 - balTime
 - errorDetect
 - verbose
+
+***
+
+## mode
