@@ -11,3 +11,8 @@
 ## Interfacing with the BMS
 - [Connections](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#connections)
 - [Usage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#usage)
+## Ratings and Characteristics
+
+## Troubleshooting
+- [Measurement Error](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting#measurement-error)
+- [Recovering From Low Charge](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting#recovering-from-low-charge)
