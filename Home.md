@@ -1,4 +1,4 @@
-# WIP
+# Home
 ## Using the BMS
 - ### Ports
 - ### Code
