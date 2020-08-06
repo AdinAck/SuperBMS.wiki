@@ -9,7 +9,7 @@ The BMS will **not** be able to charge/balance/discharge the battery at any time
 ### Charge/Balance/Discharge
 In this mode, the BMS will either charge, balance, or discharge the battery depending on what the target voltage is.
 
-In order for charging to work, an external battery charger must be connected (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections)).
+In order for charging to work, an external battery charger must be connected. (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections))
 
 If the battery is **balanced** and at the **target voltage**, the BMS mode will automatically switch back to **idle**, and 2 chirps will be played by the buzzer.
 
