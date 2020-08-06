@@ -9,7 +9,7 @@ The pins have the following labels:
 - VDD - Digital high (3.3v)
 
 # Usage
-The **default baudrate** of the BMS is **9,600** but can go up to **20,000,000**. (see [Ratings and Characteristics]())
+The **default baudrate** of the BMS is **9,600** but can go up to **20,000,000**. (see [UART Baudrate](https://github.com/AdinAck/SuperBMS/wiki/Ratings-and-Characteristics#uart-baudrate))
 
 There are 9 **configurable** values, and 6 **readable** values.
 In order to configure or read any values to and from the BMS a **command** must first be sent.
