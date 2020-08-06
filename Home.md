@@ -1,8 +1,9 @@
 # Home
 ## Design
 ## Using the BMS
-- Ports
 - Operation
+- Connections
 - Code
 ## Interfacing with the BMS
+- Connections
 - Code
