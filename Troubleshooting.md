@@ -1,5 +1,5 @@
 # Measurement Error
-The SuperBMS will attempt to detect measure errors by comparing cell voltages between measurements.
+The SuperBMS will attempt to detect measurement errors by comparing cell voltages between measurements.
 
 A **Measurement Error** will be announced by a **long tone** by the buzzer.
 
