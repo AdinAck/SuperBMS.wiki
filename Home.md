@@ -9,5 +9,5 @@
 - Connections
 - Code
 ## Interfacing with the BMS
-- Connections
-- Usage
+- [Connections](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#connections)
+- [Usage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#usage)
