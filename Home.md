@@ -1,5 +1,9 @@
 # Home
 ## Design
+- Monitoring
+- Balancing
+- Discharging
+- Charging
 ## Using the BMS
 - Operation
 - Connections
