@@ -23,7 +23,7 @@ If the BMS is in this mode due to a **measurement/battery error** and you want t
 If the BMS is in this mode due to a **critically low battery**, and you want to **charge** the battery, setting the mode to charge/balance/discharge will **not** work since the battery's low charge will trigger switching to emergency low power mode again. To **force** the charger relay closed, the **"Force Charge"** command must be used.
 
 ### Error State
-In the event that an unrecoverable error occurred, resulting in an exception being raised in **CircuitPython**, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then **exit**.
+In the event that an **unrecoverable** error occurred, resulting in an exception being raised in **CircuitPython**, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then **exit**.
 
 At this point, the BMS will need a **power cycle** or the **reset button** to be pressed.
 
