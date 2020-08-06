@@ -72,6 +72,12 @@ In the [main](https://github.com/AdinAck/SuperBMS/blob/master/code/main.py) scri
 
 The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is where most of the stuff gets done, it also contains all of the important **variables**.
 
+## Configuring the ADCs
+Information on the ADCs (**ADS1248IPWR**) can be found here:
+- [CircuitPython Library](https://github.com/AdinAck/ADS1248-CircuitPython)
+- [Datasheet](https://www.ti.com/lit/ds/symlink/ads1248.pdf?ts=1596755210613&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FADS1248)
+
+## Changing variables
 ### Here are the variables that can be changed:
 - [mode](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#mode)
 - [cellCount](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#cellcount)
