@@ -58,4 +58,20 @@ The serial communications port. (see [Interfacing with the BMS](https://github.c
 # Code
 **Only** modify the code if you **know** what you are doing.
 
-In the main script, modules are imported, pins defined, objects are initialized, and the main loop is run.
+In the [main](https://github.com/AdinAck/SuperBMS/blob/master/code/main.py) script, modules are imported, pins defined, objects are initialized, and the main loop is run.
+
+The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is where most of the stuff gets done, it also contains all of the important **variables**.
+
+### Here are the variables that can be changed:
+- mode
+- cellCount
+- maxTemp
+- fanTrigger
+- minVoltage
+- warningVoltage
+- maxVoltage
+- targetVoltage
+- dV
+- balTime
+- forceCharge
+- verbose
