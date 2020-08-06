@@ -1,6 +1,8 @@
 # Home
+## Design
 ## Using the BMS
-- ### Ports
-- ### Code
+- Ports
+- Operation
+- Code
 ## Interfacing with the BMS
-- ### Code
+- Code
