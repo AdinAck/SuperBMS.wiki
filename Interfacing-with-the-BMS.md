@@ -29,23 +29,23 @@ In the following explanations, **"Value Type"** will refer to the value type **a
 When reading values from the BMS, make sure to wait between sending the command and reading from the BMS. The length of this wait depends on the data rate of the ADCs and the current activity of the BMS, for it can only transmit/receive data at the end of every update, meaning if a charge/balance/discharge cycle is in progress the BMS will not respond on the UART bus until the cycle is over.
 
 ## Configurable Values
-- Mode
-- Maximum temperature
-- Fan trigger temperature
-- Minimum cell voltage
-- Maximum cell voltage
-- Target cell voltage
-- Maximum cell voltage difference
-- Time for charge/balance/discharge cycle
-- Verbosity
+- [Mode](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#mode)
+- [Maximum temperature](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#maximum-temperature)
+- [Fan trigger temperature](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#fan-trigger-temperature)
+- [Minimum cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#minimum-cell-voltage)
+- [Maximum cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#maximum-cell-voltage)
+- [Target cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#target-cell-voltage)
+- [Maximum cell voltage difference](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#maximum-cell-voltage-difference)
+- [Time for charge/balance/discharge cycle](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#time-for-chargebalancedischarge-cycle)
+- [Verbosity](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#verbosity)
 
 ## Readable Values
-- Total battery voltage
-- Battery capacity (percentage)
-- Mean cell voltage
-- All cell voltages
-- Board temperatures
-- Status summary
+- [Total battery voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#total-battery-voltage)
+- [Battery capacity (percentage)](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#battery-capacity-percentage)
+- [Mean cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#mean-cell-voltage)
+- [All cell voltages](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#all-cell-voltages)
+- [Board temperatures](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#board-temperatures)
+- [Status summary](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#status-summary)
 
 ***
 
