@@ -40,12 +40,13 @@ When reading values from the BMS, make sure to **wait** between sending the comm
 - [Maximum cell voltage difference](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#maximum-cell-voltage-difference)
 - [Time for charge/balance/discharge cycle](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#time-for-chargebalancedischarge-cycle)
 - [Verbosity](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#verbosity)
-- [Force charge](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#force-charge)
 
 ## Readable Values
 - [Total battery voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#total-battery-voltage)
 - [Battery capacity (percentage)](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#battery-capacity-percentage)
 - [Mean cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#mean-cell-voltage)
+- [Minimum cell voltage]()
+- [Maximum cell voltage]()
 - [All cell voltages](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#all-cell-voltages)
 - [Board temperatures](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#board-temperatures)
 - [Status summary](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#status-summary)
@@ -142,18 +143,6 @@ The verbosity of the microcontroller's USB serial console.
 **Command:**
 136
 
-**Value Type:**
-Integer (0 or 1)
-
-### Force charge
-**Description:**
-For use in emergency low power mode, forcing the charger relay to close or not.
-
-**Command:**
-137
-
-**Value Type:**
-Integer (0 or 1)
 
 ***
 
@@ -196,12 +185,38 @@ Float
 **Number of Bytes:**
 7
 
+### Minimum cell voltage
+**Description:**
+The minimum cell voltage.
+
+**Command:**
+4
+
+**Value Type:**
+Float
+
+**Number of Bytes:**
+7
+
+### Maximum cell voltage
+**Description:**
+The maximum cell voltage.
+
+**Command:**
+5
+
+**Value Type:**
+Float
+
+**Number of Bytes:**
+7
+
 ### All cell voltages
 **Description:**
 A list of all cell voltages.
 
 **Command:**
-4
+6
 
 **Value Type:**
 List of floats
@@ -214,7 +229,7 @@ List of floats
 A list of all board temperatures.
 
 **Command:**
-5
+7
 
 **Value Type:**
 List of floats
@@ -238,7 +253,7 @@ Meaning of value at index:
 
 
 **Command:**
-6
+8
 
 **Value Type:**
 List of integers
