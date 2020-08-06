@@ -89,4 +89,44 @@ The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is
 
 ***
 
-## mode
+### mode
+Controls the mode the BMS is in, being:
+- 0 - Idle
+- 1 - Charge/Balance/Discharge
+- 2 - Emergency Low Power
+
+### cellCount
+The number of cells connected to the BMS.
+
+### maxTemp
+The maximum allowed temperature for balancing/discharging.
+
+### fanTrigger
+The temperature in which the fan will be turned on.
+
+### minVoltage
+The minimum cell voltage before alarm.
+
+### maxVoltage
+The maximum cell voltage before alarm.
+
+### targetVoltage
+The voltage the BMS will try to achieve during charge/balance/discharge.
+
+### warningVoltage
+If a cell drops below this voltage, the BMS will set the corresponding index of the status summary to True when a device requests it.
+
+### shutdownVoltage
+If a cell drops below this voltage, the BMS will switch to emergency low power mode.
+
+### dV
+The target maximum cell voltage difference for balancing.
+
+### balTime
+The duration of the charge/balance/discharge cycle.
+
+### errorDetect
+The change in voltage per cell between measurements to trigger a measurement error.
+
+### verbose
+Activates lots of print statements for built-in USB console.
