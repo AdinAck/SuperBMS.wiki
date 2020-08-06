@@ -18,7 +18,7 @@ In the event that a severe **measurement/battery error** occurs or the battery i
 
 In this mode, the UART **will** still function, but many of the board's ICs will be put to **sleep** or **deactivated**. Many important operations will **not** function as well, like temperature regulation.
 
-If the BMS is in this mode due to a **measurement/battery error** and you want the BMS to go back to **normal operation**, setting the mode to idle or charge/balance/discharge may work, but the event that caused the BMS to switch to this mode is **likely to occur again**. Attempting to use a battery that often causes the BMS to switch to this mode is **not** advised and could be very **dangerous**.
+If the BMS is in this mode due to a **measurement/battery error** and you want the BMS to go back to **normal operation**, setting the mode to idle or charge/balance/discharge may work, but the event that caused the BMS to switch to this mode is **likely to occur again**. Attempting to use a battery that often causes the BMS to switch to this mode is **not** advised and could be very **dangerous**. (see [TroubleShooting]())
 
 If the BMS is in this mode due to a **critically low battery**, and you want to **charge** the battery, setting the mode to charge/balance/discharge will **not** work since the battery's low charge will trigger switching to emergency low power mode again. To **force** the charger relay closed, the **"Force Charge"** command must be used.
 
