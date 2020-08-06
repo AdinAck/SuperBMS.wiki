@@ -96,37 +96,37 @@ Controls the mode the BMS is in, being:
 - 2 - Emergency Low Power
 
 ### cellCount
-The number of cells connected to the BMS.
+The **number** of cells connected to the BMS.
 
 ### maxTemp
-The maximum allowed temperature for balancing/discharging.
+The **maximum** allowed temperature for balancing/discharging.
 
 ### fanTrigger
-The temperature in which the fan will be turned on.
+The temperature in which the fan will be turned **on**.
 
 ### minVoltage
-The minimum cell voltage before alarm.
+The **minimum** cell voltage before **alarm**.
 
 ### maxVoltage
-The maximum cell voltage before alarm.
+The **maximum** cell voltage before **alarm**.
 
 ### targetVoltage
-The voltage the BMS will try to achieve during charge/balance/discharge.
+The voltage the BMS will try to **achieve** during [Charge/Balance/Discharge]().
 
 ### warningVoltage
-If a cell drops below this voltage, the BMS will set the corresponding index of the status summary to True when a device requests it.
+If a cell drops **below** this voltage, the BMS will set the corresponding index of the status summary to **True** when a device requests it.
 
 ### shutdownVoltage
-If a cell drops below this voltage, the BMS will switch to emergency low power mode.
+If a cell drops **below** this voltage, the BMS will switch to [Emergency Low Power]() mode.
 
 ### dV
-The target maximum cell voltage difference for balancing.
+The target maximum cell voltage difference for **balancing**.
 
 ### balTime
-The duration of the charge/balance/discharge cycle.
+The **duration** of the charge/balance/discharge cycle.
 
 ### errorDetect
-The change in voltage per cell between measurements to trigger a measurement error.
+The **change** in voltage per cell **between measurements** to trigger a [Measurement Error]().
 
 ### verbose
-Activates lots of print statements for built-in USB console.
+Activates lots of print statements for the built-in USB console.
