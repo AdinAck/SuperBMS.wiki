@@ -14,13 +14,11 @@ In order for charging to work, an external battery charger must be connected. (s
 If the battery is **balanced** and at the **target voltage**, the BMS mode will automatically switch back to **idle**, and 2 chirps will be played by the buzzer.
 
 ### Emergency Low Power
-In the event that a severe **measurement/battery error** occurs or the battery is at a **critically low charge**, the BMS will switch to this mode.
+In the event that the battery is at a **critically low charge**, the BMS will switch to this mode.
 
-In this mode, the UART **will** still function, but many of the board's ICs will be put to **sleep** or **deactivated**. Many important operations will **not** function as well, like temperature regulation.
+In this mode, the UART **will** still function, but many of the board's ICs will be put to **sleep** or **deactivated**. If the device that communicates with the BMS over the UART was powered by the BMS, it will **no longer** be powered as the BMS has stopped providing power to the **P+** and **P-** terminals. Many important operations will **not** function as well, like temperature regulation.
 
-If the BMS is in this mode due to a **measurement/battery error** and you want the BMS to go back to **normal operation**, setting the mode to idle or charge/balance/discharge may work, but the event that caused the BMS to switch to this mode is **likely to occur again**. Attempting to use a battery that often causes the BMS to switch to this mode is **not** advised and could be very **dangerous**, although faulty components on the board could also cause this issue. (see [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting))
-
-If the BMS is in this mode due to a **critically low battery**, and you want to **charge** the battery, setting the mode to charge/balance/discharge will **not** work since the battery's low charge will trigger switching to emergency low power mode again. To **force** the charger relay closed, the **"Force Charge"** command must be used.
+If you want to **charge** the battery, the **reset** button must be pressed once a charger is **connected**. After the board resets, the charger relay will **close**, allowing the charger to charge the battery. Once the battery charges enough, the BMS will **restore** power to the **P+** and **P-** terminals.
 
 ### Error State
 In the event that an **unrecoverable** error occurred, resulting in an exception being raised in **CircuitPython**, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then **exit**.
