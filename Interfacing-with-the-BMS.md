@@ -38,7 +38,7 @@ When reading values from the BMS, make sure to **wait** between sending the comm
 - [Maximum cell voltage difference](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#maximum-cell-voltage-difference)
 - [Time for charge/balance/discharge cycle](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#time-for-chargebalancedischarge-cycle)
 - [Verbosity](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#verbosity)
-- 
+- [Force charge](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#force-charge)
 
 ## Readable Values
 - [Total battery voltage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#total-battery-voltage)
