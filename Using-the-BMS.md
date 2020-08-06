@@ -14,7 +14,7 @@ In order for charging to work, an external battery charger must be connected (se
 If the battery is **balanced** and at the **target voltage**, the BMS mode will automatically switch back to **idle**, and 2 chirps will be played by the buzzer.
 
 ### Emergency Low Power
-In the event that a severe measurement/battery error occurs or the battery is at a critically low charge, the BMS will switch to this mode.
+In the event that a severe **measurement/battery error** occurs or the battery is at a **critically low charge**, the BMS will switch to this mode.
 
 In this mode, the UART **will** still function, but many of the board's ICs will be put to **sleep** or **deactivated**. Many important operations will **not** function as well, like temperature regulation.
 
