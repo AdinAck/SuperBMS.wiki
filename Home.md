@@ -5,9 +5,9 @@
 - Discharging
 - Charging
 ## Using the BMS
-- Operation
-- Connections
-- Code
+- [Operation](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#operation)
+- [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections)
+- [Code](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#code)
 ## Interfacing with the BMS
 - [Connections](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#connections)
 - [Usage](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#usage)
