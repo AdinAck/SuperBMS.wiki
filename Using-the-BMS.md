@@ -78,10 +78,11 @@ The [BMS](https://github.com/AdinAck/SuperBMS/blob/master/code/BMS.py) object is
 - maxTemp
 - fanTrigger
 - minVoltage
-- warningVoltage
 - maxVoltage
 - targetVoltage
+- warningVoltage
+- shutdownVoltage
 - dV
 - balTime
-- forceCharge
+- errorDetect
 - verbose
