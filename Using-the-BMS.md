@@ -56,3 +56,6 @@ A **MOSFET** is between **B-** and **P-** for controlling whether the **load** i
 The serial communications port. (see [Interfacing with the BMS](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS))
 
 # Code
+**Only** modify the code if you **know** what you are doing.
+
+In the main script, modules are imported, pins defined, objects are initialized, and the main loop is run.
