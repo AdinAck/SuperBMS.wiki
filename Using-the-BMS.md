@@ -16,7 +16,7 @@ If the battery is balanced and at the target voltage, the BMS mode will automati
 ### Emergency Low Power
 In the event that a severe measurement/battery error occurs, the BMS will switch to this mode.
 
-In this mode, the UART will still function, but many of the board's ICs will be put to sleep or deactivated. Charging will **not** be possible while in this mode, the BMS **must** be set back to Charge/Balance/Discharge mode in order to charge although this is not recommended until the reason for the error has been resolved..
+In this mode, the UART will still function, but many of the board's ICs will be put to sleep or deactivated. Charging will **not** be possible while in this mode, the BMS **must** be set back to Charge/Balance/Discharge mode in order to charge, although this is not recommended until the reason for the error has been resolved..
 
 # Connections
 
