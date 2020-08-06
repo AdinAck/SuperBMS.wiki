@@ -26,7 +26,7 @@ In the following explanations, **"Value Type"** will refer to the value type **a
 
 ### Important Note
 
-When reading values from the BMS, make sure to wait between sending the command and reading from the BMS. The length of this wait depends on the data rate of the ADCs and the current activity of the BMS, for it can only transmit/receive data at the end of every update, meaning if a charge/balance/discharge cycle is in progress the BMS will not respond on the UART bus until the cycle is over.
+When reading values from the BMS, make sure to **wait** between sending the command and reading from the BMS. The **length** of this wait depends on the **data rate** of the ADCs and the **current activity** of the BMS, for it can only transmit/receive data at the **end** of every update, meaning if a charge/balance/discharge cycle is in progress the BMS will **not** respond on the UART bus until the cycle is over.
 
 ## Configurable Values
 - [Mode](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS#mode)
