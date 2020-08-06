@@ -35,7 +35,7 @@ In the event that an **unrecoverable** error occurred, resulting in an exception
 
 At this point, the BMS will need a **power cycle** or the **reset button** to be pressed.
 
-Please create an **issue** on this repository if an error occurs.
+Please create an **issue** on this repository if an error occurs after reading [Troubleshooting](https://github.com/AdinAck/SuperBMS/wiki/Troubleshooting).
 
 # Connections
 The SuperBMS has **8** connections.
