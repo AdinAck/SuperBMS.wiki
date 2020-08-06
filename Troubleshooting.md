@@ -23,7 +23,7 @@ If the op-amps and ADCs are working, test the battery by putting it under **load
 ***
 
 # Recovering From Low Charge
-If a battery cell has discharged **below** the [shutdown voltage]() the BMS _may_ be able to recover the battery, depending on the following:
+If a battery cell has discharged **below** the [shutdown voltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#shutdownvoltage) the BMS _may_ be able to recover the battery, depending on the following:
 - How low is the cell?
 - How charged are other cells?
 - Is the discharged cell one of the first 4 cells?
