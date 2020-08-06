@@ -50,7 +50,7 @@ In the following explanations, **"Value Type"** will refer to the value type **a
 The BMS mode, being:
 - 0 - Idle
 - 1 - Charge/Balance/Discharge
-- 2 - Extreme low power mode
+- 2 - Emergency low power mode
 
 **Command:**
 128
@@ -137,3 +137,94 @@ The verbosity of the microcontroller's USB serial console.
 
 **Value Type:**
 Integer (0 or 1)
+
+***
+
+### Total battery voltage
+**Description:**
+The summed voltage of all battery cells.
+
+**Command:**
+1
+
+**Value Type:**
+Float
+
+**Number of Bytes:**
+7
+
+### Battery capacity (percentage)
+**Description:**
+The remaining charge of the battery as represented by a percentage.
+
+**Command:**
+2
+
+**Value Type:**
+Integer
+
+**Number of Bytes:**
+2
+
+### Mean cell voltage
+**Description:**
+The average cell voltage of all cells.
+
+**Command:**
+3
+
+**Value Type:**
+Float
+
+**Number of Bytes:**
+7
+
+### All cell voltages
+**Description:**
+A list of all cell voltages.
+
+**Command:**
+4
+
+**Value Type:**
+List of floats
+
+**Number of Bytes:**
+160
+
+### Board temperatures
+**Description:**
+A list of all board temperatures.
+
+**Command:**
+5
+
+**Value Type:**
+List of floats
+
+**Number of Bytes:**
+30
+
+### Status summary
+**Description:**
+A list of integers depicting the state of the BMS.
+
+Meaning of value at index:
+
+0. BMS is in emergency low power mode
+1. Minimum cell is below warning voltage.
+2. Minimum cell is below minimum voltage.
+3. Maximum cell is above maximum voltage.
+4. A fatal measurement/battery error occurred.
+5. Maximum cell difference exceeds specified maximum cell difference for balancing.
+6. Maximum board temperature exceeds maximum acceptable temperature.
+
+
+**Command:**
+6
+
+**Value Type:**
+List of integers
+
+**Number of Bytes:**
+7
