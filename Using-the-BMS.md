@@ -11,12 +11,17 @@ In this mode, the BMS will either charge, balance, or discharge the battery depe
 
 In order for charging to work, an external battery charger must be connected (see [Connections]()).
 
-If the battery is balanced and at the target voltage, the BMS mode will automatically switch back to idle, and 2 chirps will be played by the buzzer.
+If the battery is balanced and at the target voltage, the BMS mode will automatically switch back to Idle, and 2 chirps will be played by the buzzer.
 
 ### Emergency Low Power
 In the event that a severe measurement/battery error occurs, the BMS will switch to this mode.
 
 In this mode, the UART will still function, but many of the board's ICs will be put to sleep or deactivated. Charging will **not** be possible while in this mode, the BMS **must** be set back to Charge/Balance/Discharge mode in order to charge, although this is not recommended until the error has been resolved.
+
+### Error state
+If an error occurs in the _code_ of the BMS rather than in real life, the buzzer will play a long tone to indicate an error and the BMS will put all ADCs to sleep, **disconnect** all discharging resistors, **disconnect** the charger, turn the fan **on** until the board is cool, and then exit.
+
+At this point, the BMS will need a power cycle or the reset button to be pressed.
 
 # Connections
 
