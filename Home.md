@@ -1,5 +1,5 @@
 # Home
-## Design
+## Design and Concepts
 - Monitoring
 - Balancing
 - Discharging
