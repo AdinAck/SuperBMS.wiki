@@ -53,6 +53,6 @@ A **relay** is between **B-** and **C-** for controlling whether the **charger**
 A **MOSFET** is between **B-** and **P-** for controlling whether the **load** is connected or not.
 
 ### UART
-The serial communications port. (see [Interfacing with BMS]())
+The serial communications port. (see [Interfacing with the BMS](https://github.com/AdinAck/SuperBMS/wiki/Interfacing-with-the-BMS))
 
 # Code
