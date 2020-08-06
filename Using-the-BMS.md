@@ -11,7 +11,7 @@ In this mode, the BMS will either charge, balance, or discharge the battery depe
 
 In order for charging to work, an external battery charger must be connected (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections)).
 
-If the battery is balanced and at the target voltage, the BMS mode will automatically switch back to idle, and 2 chirps will be played by the buzzer.
+If the battery is **balanced** and at the **target voltage**, the BMS mode will automatically switch back to **idle**, and 2 chirps will be played by the buzzer.
 
 ### Emergency Low Power
 In the event that a severe measurement/battery error occurs or the battery is at a critically low charge, the BMS will switch to this mode.
