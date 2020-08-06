@@ -28,5 +28,28 @@ In the event that an **unrecoverable** error occurred, resulting in an exception
 At this point, the BMS will need a **power cycle** or the **reset button** to be pressed.
 
 # Connections
+The SuperBMS has **8** connections, whether they be pads, pins, or ports!
+- Main Battery Port
+- B+ C+ P+
+- B- C- P-
+- UART
+
+
+### Main Battery Port
+The Main Battery Port is where the individual **cells** are connected to the BMS.
+
+This port also supplies **power** to the BMS.
+
+### B+ C+ P+
+The battery, charger, and load **positives**. All connected together.
+
+Current flow between these pads is **unregulated**.
+
+### B- C- P-
+The battery, charger, and load **negatives**.
+
+A **relay** is between **B-** and **C-** for controlling whether the **charger** is connected or not.
+
+A **MOSFET** is between **B-** and **P-** for controlling whether the **load** is connected or not.
 
 # Code
