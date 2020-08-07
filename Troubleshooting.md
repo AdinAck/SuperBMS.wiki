@@ -34,7 +34,7 @@ If the cell has **not** discharged much more below the **shutdown voltage** the 
 If the cell has continued to discharge below the **shutdown voltage** the chances of recovery are much less.
 
 ### How charged are other cells?
-This is a very **important** question. If other cells are **much** higher than the discharged cell, the BMS may **not** be able to charge the discharged cell as fast, depending on when the other cells reach the [maximum cell voltage]().
+This is a very **important** question. If other cells are **much** higher than the discharged cell, the BMS may **not** be able to charge the discharged cell as fast, depending on when the other cells reach the [maximum cell voltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#maxvoltage).
 
 ### Is the discharged cell one of the first 4 cells?
 If this is true, then this cell is partially responsible for **powering** the BMS. If any **balancing** is required during charging, the fan will draw a good amount of current from the first 4 cells, making it take **longer** to charge (not much longer but still significant with a very discharged cell).
