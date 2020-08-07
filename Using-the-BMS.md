@@ -7,7 +7,7 @@ When the BMS is in idle mode, it will constantly monitor the cell voltages and b
 The BMS will **not** be able to charge/balance/discharge the battery at any time while in idle mode. The mode **must** be externally changed in order for the BMS to be able to charge/balance/discharge.
 
 ### Charge/Balance/Discharge
-In this mode, the BMS will either charge, balance, or discharge the battery depending on what the [target voltage]() is.
+In this mode, the BMS will either charge, balance, or discharge the battery depending on what the [target voltage](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#targetvoltage) is.
 
 In order for charging to work, an external battery charger must be connected. (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections))
 
