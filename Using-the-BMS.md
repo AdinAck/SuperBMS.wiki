@@ -2,12 +2,12 @@
 The SuperBMS has 3 modes: Idle, Charge/Balance/Discharge, and Emergency Low Power.
 
 ### Idle
-When the BMS is in Idle mode, it will constantly monitor the cell voltages and board temperatures. If anything goes wrong, an alarm will be triggered, and a reason for the alarm will be printed to the serial console whether or not verbosity is turned on.
+When the BMS is in idle mode, it will constantly monitor the cell voltages and board temperatures. If anything goes wrong, an alarm will be triggered, and a reason for the alarm will be printed to the serial console whether or not verbosity is turned on.
 
 The BMS will **not** be able to charge/balance/discharge the battery at any time while in idle mode. The mode **must** be externally changed in order for the BMS to be able to charge/balance/discharge.
 
 ### Charge/Balance/Discharge
-In this mode, the BMS will either charge, balance, or discharge the battery depending on what the target voltage is.
+In this mode, the BMS will either charge, balance, or discharge the battery depending on what the [target voltage]() is.
 
 In order for charging to work, an external battery charger must be connected. (see [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections))
 
