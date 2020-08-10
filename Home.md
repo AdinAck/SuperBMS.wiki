@@ -1,9 +1,4 @@
 # Home
-## Design and Concepts
-- Monitoring
-- Balancing
-- Discharging
-- Charging
 ## Using the BMS
 - [Operation](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#operation)
 - [Connections](https://github.com/AdinAck/SuperBMS/wiki/Using-the-BMS#connections)
