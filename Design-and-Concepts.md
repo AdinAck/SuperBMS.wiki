@@ -1,7 +1,0 @@
-# Monitoring
-
-# Balancing
-
-# Discharging
-
-# Charging
